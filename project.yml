@@ -1,0 +1,40 @@
+name: BattCheck
+options:
+  bundleIdPrefix: com.taiyang001
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+targets:
+  BattCheck:
+    type: application
+    platform: iOS
+    sources:
+      - path: BattCheck
+    info:
+      path: BattCheck/Info.plist
+      properties:
+        CFBundleDisplayName: BattCheck
+        UILaunchStoryboardName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Analytics Log
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes:
+              - public.data
+              - public.text
+              - public.json
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.taiyang001.BattCheck
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
