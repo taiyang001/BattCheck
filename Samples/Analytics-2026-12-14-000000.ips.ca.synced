@@ -1,0 +1,2 @@
+{"bug_type":"277","timestamp":"2026-12-14 00:00:00.00 +0800","os_version":"iPhone OS 26.5"}
+{"_note":"SYNTHETIC SAMPLE for parser testing only - not real device data","com.apple.power.battery":{"last_value_CycleCount":128,"last_value_NominalChargeCapacity":4420,"last_value_MaximumFCC":4685,"last_value_DesignCapacity":4685,"last_value_MaximumCapacityPercent":94,"last_value_MaximumQmax":4510,"last_value_MaximumTemperature":425,"last_value_MinimumTemperature":85,"last_value_AverageTemperature":298,"last_value_FlashWriteCount":512}}
